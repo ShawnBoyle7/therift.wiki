@@ -13,3 +13,4 @@ These are the API routes.
 These are the front-end routes.
 
 ## [Database Schema](https://github.com/ShawnBoyle7/therift/wiki/Database-Schema)
+This is my database schema.
