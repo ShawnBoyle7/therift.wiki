@@ -25,7 +25,7 @@
 
 ## Account Deletion:
 
-- As an authenticated user, I want to permanently delete my account and all associated data, so that I can remove my information from the platform.
+- As an authenticated user, I want to permanently delete my account and all associated data and receive a confirmation message, so that I can remove my information from the platform.
 
 
 # Game Maps
@@ -52,16 +52,16 @@
 - As a user, I want to have options for map objectives including League of Legend's void monsters, dragons, Dota 2's Roshan, or bomb plants in Counter-Strike 2, so that I can plan out scenarios with dynamic objective locations.
 
 
-# Map Scenarios
+# Scenarios
 
-## Map Scenario Downloading
+## Scenario Creation
+- As a user, I want to be able to click a "+" button in the top right of the scenarios section to create a new scenario, so that I can have multiple scenarios to work on and reference.
+
+## Scenario Updating
+- As a user, I want to be able to update my scenario by interacting with the map while on a specific scenario, so that I can seamlessly update my scenarios in real time.
+
+## Scenario Deletion
+- As a user, I want to be able to delete my scenario, so that I can reduce clutter in my saved scenarios list.
+
+## Scenario Downloading
 - As a user, I want to be able to download the scenario I've created, so that I can access my scenarios offline.
-
-## Map Scenario Creation
-- As a user,
-
-## Map Scenario Updating
-- As a user,
-
-## Map Scenario Deletion
-- As a user,
